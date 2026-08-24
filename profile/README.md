@@ -1,4 +1,8 @@
 <p align="center">
+  **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+</p>
+
+<p align="center">
   <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
 </p>
 
