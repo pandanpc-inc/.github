@@ -1,5 +1,14 @@
 <p align="center">
-  [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.md">English</a> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.zh-CN.md">简体中文</a> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.zh-TW.md">繁體中文</a> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.ja.md">日本語</a> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.ko.md">한국어</a> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.es.md">Español</a> ·
+  <b>Français</b> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.de.md">Deutsch</a> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.pt-BR.md">Português</a> ·
+  <a href="https://github.com/pandanpc-inc/.github/blob/main/profile/README.ru.md">Русский</a>
 </p>
 
 <p align="center">
