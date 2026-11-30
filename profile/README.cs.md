@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Vaši programovací agenti, vaše stroje, vaše soukromá síť — dostupné odkudkoli.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Stáhnout</a> ·
-  <a href="https://pandanpc.com/docs">Dokumentace</a> ·
-  <a href="https://pandanpc.com/leaderboard">Žebříčky</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Stáhnout</a> ·
+  <a href="https://pandasi.ai/docs">Dokumentace</a> ·
+  <a href="https://pandasi.ai/leaderboard">Žebříčky</a>
 </p>
 
 ---
 
-Váš programovací agent běží dál na vašem vlastním stroji — vaše soubory, váš git checkout, vaše prostředí. PandaNpc vedle něj spouští malý most a poskytuje vám živé připojení odkudkoli, takže můžete poslat prompt, schválit volání nástroje nebo si přečíst diff, aniž byste seděli u daného stolu.
+Váš programovací agent běží dál na vašem vlastním stroji — vaše soubory, váš git checkout, vaše prostředí. PandaSI vedle něj spouští malý most a poskytuje vám živé připojení odkudkoli, takže můžete poslat prompt, schválit volání nástroje nebo si přečíst diff, aniž byste seděli u daného stolu.
 
 Kolem toho je zbytek aplikace: soukromá síť zařízení, multi-modelový chat, poznámky, terminál, plánovaná spuštění agentů, pošta, kterou si váš agent může číst, a živé žebříčky modelů.
 
@@ -67,7 +67,7 @@ Kolem toho je zbytek aplikace: soukromá síť zařízení, multi-modelový chat
 
 Vlastní Remote Control od Anthropicu vyžaduje, aby vaše relace mluvila přímo s `api.anthropic.com` v rámci tarifu Pro, Max, Team nebo Enterprise. Jeho dokumentace uvádí, co ho vypíná: autentizace pomocí API klíče, Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry a jakékoli vlastní `ANTHROPIC_BASE_URL` ukazující na LLM bránu nebo proxy — i když jste přihlášeni přes claude.ai.
 
-PandaNpc komunikuje s CLI na vašem stroji, ne s poskytovatelem modelu. Ať už máte nakonfigurován jakýkoli endpoint, bránu nebo model, připojení funguje stejně — **a váš kód nikdy neopustí váš stroj.**
+PandaSI komunikuje s CLI na vašem stroji, ne s poskytovatelem modelu. Ať už máte nakonfigurován jakýkoli endpoint, bránu nebo model, připojení funguje stejně — **a váš kód nikdy neopustí váš stroj.**
 
 ## Vaše zařízení v jedné soukromé síti
 
@@ -90,12 +90,12 @@ Každý stroj, do kterého se přihlásíte — stolní počítače, servery i v
 | **Pošta, kterou si váš agent může číst** | Připojte e-mailovou schránku přes IMAP, včetně historie, aby v ní váš agent mohl vyhledávat a odpovídat na otázky. |
 | **Žebříčky modelů** | Šestnáct žebříčků — chat, kódování, obrázky, video, TTS, ASR, agenti a další — z arena.ai, OpenRouter a Artificial Analysis. |
 | **Screenshot a OCR** | Zachyťte, anotujte, připněte na obrazovku, extrahujte text a přeložte jej, s vodoznakem. |
-| **MCP server** | Ovládejte PandaNpc z libovolného klienta podporujícího MCP. |
+| **MCP server** | Ovládejte PandaSI z libovolného klienta podporujícího MCP. |
 
 ## Kde to běží
 
 **Windows · macOS · Linux · iOS · jakýkoli prohlížeč** — s 29 jazyky rozhraní a designem Liquid Glass ve stylu Apple pro světlý i tmavý režim.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
