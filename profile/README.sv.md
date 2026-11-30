@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Dina kodagenter, dina maskiner, ditt privata nätverk — nåbart var du än är.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Ladda ner</a> ·
-  <a href="https://pandanpc.com/docs">Dokumentation</a> ·
-  <a href="https://pandanpc.com/leaderboard">Topplistor</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Ladda ner</a> ·
+  <a href="https://pandasi.ai/docs">Dokumentation</a> ·
+  <a href="https://pandasi.ai/leaderboard">Topplistor</a>
 </p>
 
 ---
 
-Din kodagent fortsätter att köra på din egen maskin — dina filer, din git-utcheckning, din miljö. PandaNpc kör en liten brygga bredvid den och ger dig en live-anslutning var du än är, så att du kan skicka en prompt, godkänna ett verktygsanrop eller läsa diffen utan att sitta vid det skrivbordet.
+Din kodagent fortsätter att köra på din egen maskin — dina filer, din git-utcheckning, din miljö. PandaSI kör en liten brygga bredvid den och ger dig en live-anslutning var du än är, så att du kan skicka en prompt, godkänna ett verktygsanrop eller läsa diffen utan att sitta vid det skrivbordet.
 
 Runt det finns resten av appen: ett privat enhetsnätverk, multimodellchatt, anteckningar, en terminal, schemalagda agentkörningar, e-post som din agent kan läsa, och live-topplistor för modeller.
 
@@ -67,7 +67,7 @@ Runt det finns resten av appen: ett privat enhetsnätverk, multimodellchatt, ant
 
 Anthropics egen Remote Control kräver att din session pratar direkt med `api.anthropic.com` på en Pro-, Max-, Team- eller Enterprise-plan. Dess dokumentation listar vad som stänger av det: API-nyckelautentisering, Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, och alla anpassade `ANTHROPIC_BASE_URL` som pekar på en LLM-gateway eller proxy — även om du är inloggad med claude.ai.
 
-PandaNpc pratar med CLI:n på din maskin, inte med en modellleverantör. Oavsett vilken endpoint, gateway eller modell du har konfigurerat fungerar anslutningen på samma sätt — **och din kod lämnar aldrig din maskin.**
+PandaSI pratar med CLI:n på din maskin, inte med en modellleverantör. Oavsett vilken endpoint, gateway eller modell du har konfigurerat fungerar anslutningen på samma sätt — **och din kod lämnar aldrig din maskin.**
 
 ## Dina enheter i ett privat nätverk
 
@@ -90,12 +90,12 @@ Varje maskin du loggar in på — stationära datorer, servrar och din **telefon
 | **E-post som din agent kan läsa** | Anslut en brevlåda via IMAP, inklusive historik, så att din agent kan söka i den och svara på frågor om den. |
 | **Modelltopplistor** | Sexton listor — chatt, kodning, bild, video, TTS, ASR, agenter och mer — från arena.ai, OpenRouter och Artificial Analysis. |
 | **Skärmdump och OCR** | Fånga, annotera, fäst på skärmen, extrahera text och översätt den, med vattenmärkning. |
-| **MCP-server** | Styr PandaNpc från valfri MCP-kompatibel klient. |
+| **MCP-server** | Styr PandaSI från valfri MCP-kompatibel klient. |
 
 ## Där den körs
 
 **Windows · macOS · Linux · iOS · valfri webbläsare** — med 29 gränssnittsspråk och en Apple-inspirerad Liquid Glass-design i ljust och mörkt.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
