@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Koodausagenttisi, koneesi, yksityinen verkkosi — tavoitettavissa mistä tahansa.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Lataa</a> ·
-  <a href="https://pandanpc.com/docs">Dokumentaatio</a> ·
-  <a href="https://pandanpc.com/leaderboard">Tulostaulukot</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Lataa</a> ·
+  <a href="https://pandasi.ai/docs">Dokumentaatio</a> ·
+  <a href="https://pandasi.ai/leaderboard">Tulostaulukot</a>
 </p>
 
 ---
 
-Koodausagenttisi jatkaa toimintaansa omalla koneellasi — tiedostosi, git-checkoutisi, ympäristösi. PandaNpc ajaa pienen sillan sen rinnalla ja antaa sinulle reaaliaikaisen yhteyden mistä tahansa, joten voit lähettää kehotteen, hyväksyä työkalukutsun tai lukea diffin olematta sen koneen ääressä.
+Koodausagenttisi jatkaa toimintaansa omalla koneellasi — tiedostosi, git-checkoutisi, ympäristösi. PandaSI ajaa pienen sillan sen rinnalla ja antaa sinulle reaaliaikaisen yhteyden mistä tahansa, joten voit lähettää kehotteen, hyväksyä työkalukutsun tai lukea diffin olematta sen koneen ääressä.
 
 Sen ympärille rakentuu loput sovelluksesta: yksityinen laiteverkko, monimalli-chat, muistiinpanot, pääte, ajastetut agenttiajot, posti jonka agenttisi voi lukea, ja reaaliaikaiset mallien tulostaulukot.
 
@@ -67,7 +67,7 @@ Sen ympärille rakentuu loput sovelluksesta: yksityinen laiteverkko, monimalli-c
 
 Anthropicin oma Remote Control edellyttää, että istuntosi keskustelee suoraan `api.anthropic.com` -osoitteen kanssa Pro-, Max-, Team- tai Enterprise-tilillä. Sen dokumentaatio luettelee, mikä sen kytkee pois päältä: API-avaimen tunnistautuminen, Amazon Bedrock, Google Cloudin Agent Platform, Microsoft Foundry ja mikä tahansa mukautettu `ANTHROPIC_BASE_URL`, joka osoittaa LLM-yhdyskäytävään tai välityspalvelimeen — vaikka olisit kirjautunut sisään claude.ai:ssa.
 
-PandaNpc keskustelee koneesi CLI:n kanssa, ei mallipalveluntarjoajan kanssa. Riippumatta siitä, minkä päätepisteen, yhdyskäytävän tai mallin olet määrittänyt, yhteys toimii samalla tavalla — **eikä koodisi koskaan poistu koneeltasi.**
+PandaSI keskustelee koneesi CLI:n kanssa, ei mallipalveluntarjoajan kanssa. Riippumatta siitä, minkä päätepisteen, yhdyskäytävän tai mallin olet määrittänyt, yhteys toimii samalla tavalla — **eikä koodisi koskaan poistu koneeltasi.**
 
 ## Laitteesi yhdessä yksityisessä verkossa
 
@@ -90,12 +90,12 @@ Jokainen kone, jolle kirjaudut — työpöydät, palvelimet ja **puhelimesi** �
 | **Sähköposti, jonka agenttisi voi lukea** | Yhdistä postilaatikko IMAP:n kautta, mukaan lukien historia, jotta agenttisi voi hakea siitä ja vastata siihen liittyviin kysymyksiin. |
 | **Mallien tulostaulukot** | Kuusitoista taulukkoa — chat, koodaus, kuva, video, TTS, ASR, agentit ja muut — lähteistä arena.ai, OpenRouter ja Artificial Analysis. |
 | **Kuvakaappaus ja OCR** | Kaappaa, merkitse, kiinnitä ruudulle, poimi teksti ja käännä se — vesileimauksella. |
-| **MCP-palvelin** | Ohjaa PandaNpca mistä tahansa MCP-yhteensopivasta asiakassovelluksesta. |
+| **MCP-palvelin** | Ohjaa PandaSIa mistä tahansa MCP-yhteensopivasta asiakassovelluksesta. |
 
 ## Missä se toimii
 
 **Windows · macOS · Linux · iOS · mikä tahansa selain** — 29 käyttöliittymäkielellä ja Apple-tyylisellä Liquid Glass -muotoilulla vaaleassa ja tummassa tilassa.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
