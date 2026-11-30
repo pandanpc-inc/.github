@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>你的程式代理、你的機器、你的私有網路 — 隨處皆可存取。</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">下載</a> ·
-  <a href="https://pandanpc.com/docs">文件</a> ·
-  <a href="https://pandanpc.com/leaderboard">排行榜</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">下載</a> ·
+  <a href="https://pandasi.ai/docs">文件</a> ·
+  <a href="https://pandasi.ai/leaderboard">排行榜</a>
 </p>
 
 ---
 
-你的程式代理會在你自己的機器上持續執行 — 你的檔案、你的 git checkout、你的環境。PandaNpc 會在它旁邊執行一個小型橋接器，並提供你從任何地方的即時連線，讓你可以傳送提示、核准工具呼叫，或閱讀 diff，而不必坐在辦公桌前。
+你的程式代理會在你自己的機器上持續執行 — 你的檔案、你的 git checkout、你的環境。PandaSI 會在它旁邊執行一個小型橋接器，並提供你從任何地方的即時連線，讓你可以傳送提示、核准工具呼叫，或閱讀 diff，而不必坐在辦公桌前。
 
 除此之外，應用程式還包含：私有裝置網路、多模型聊天、筆記、終端機、排定的代理執行、你的代理可讀取的郵件，以及即時模型排行榜。
 
@@ -67,7 +67,7 @@
 
 Anthropic 自家的遠端控制功能要求你的工作階段必須直接與 `api.anthropic.com` 通訊，且需使用 Pro、Max、Team 或 Enterprise 方案。其文件列出了會讓它失效的項目：API-key 驗證、Amazon Bedrock、Google Cloud 的 Agent Platform、Microsoft Foundry，以及任何指向 LLM 閘道或代理伺服器的自訂 `ANTHROPIC_BASE_URL` — 即使你已使用 claude.ai 登入也一樣。
 
-PandaNpc 與你機器上的 CLI 通訊，而不是與模型供應商通訊。無論你設定的是哪種端點、閘道或模型，連線的運作方式都相同 — **而且你的程式碼永遠不會離開你的機器。**
+PandaSI 與你機器上的 CLI 通訊，而不是與模型供應商通訊。無論你設定的是哪種端點、閘道或模型，連線的運作方式都相同 — **而且你的程式碼永遠不會離開你的機器。**
 
 ## 你的裝置都在同一個私有網路上
 
@@ -90,12 +90,12 @@ PandaNpc 與你機器上的 CLI 通訊，而不是與模型供應商通訊。無
 | **你的代理可讀取的郵件** | 透過 IMAP 連接郵件信箱，包含歷史郵件，讓你的代理可以搜尋並回答相關問題。 |
 | **模型排行榜** | 十六個排行榜 — 聊天、程式碼、影像、影片、TTS、ASR、代理等 — 來自 arena.ai、OpenRouter 與 Artificial Analysis。 |
 | **截圖與 OCR** | 擷取、標註、釘選至螢幕、擷取文字並翻譯，並支援浮水印。 |
-| **MCP 伺服器** | 從任何支援 MCP 的用戶端驅動 PandaNpc。 |
+| **MCP 伺服器** | 從任何支援 MCP 的用戶端驅動 PandaSI。 |
 
 ## 支援的執行環境
 
 **Windows · macOS · Linux · iOS · 任何瀏覽器** — 提供 29 種介面語言，以及 Apple 風格的 Liquid Glass 設計，支援淺色與深色模式。
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
