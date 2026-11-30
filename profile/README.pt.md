@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Seus agentes de codificação, suas máquinas, sua rede privada — acessíveis de qualquer lugar.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Baixar</a> ·
-  <a href="https://pandanpc.com/docs">Documentação</a> ·
-  <a href="https://pandanpc.com/leaderboard">Rankings</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Baixar</a> ·
+  <a href="https://pandasi.ai/docs">Documentação</a> ·
+  <a href="https://pandasi.ai/leaderboard">Rankings</a>
 </p>
 
 ---
 
-Seu agente de codificação continua rodando na sua própria máquina — seus arquivos, seu checkout git, seu ambiente. O PandaNpc executa uma pequena ponte ao lado dele e oferece uma conexão ao vivo de qualquer lugar, para que você possa enviar um prompt, aprovar uma chamada de ferramenta ou ler o diff sem estar naquela mesa.
+Seu agente de codificação continua rodando na sua própria máquina — seus arquivos, seu checkout git, seu ambiente. O PandaSI executa uma pequena ponte ao lado dele e oferece uma conexão ao vivo de qualquer lugar, para que você possa enviar um prompt, aprovar uma chamada de ferramenta ou ler o diff sem estar naquela mesa.
 
 Em torno disso está o restante do aplicativo: uma rede privada de dispositivos, chat multimodelo, notas, um terminal, execuções agendadas de agentes, e-mail que seu agente pode ler e rankings de modelos ao vivo.
 
@@ -67,7 +67,7 @@ Em torno disso está o restante do aplicativo: uma rede privada de dispositivos,
 
 O controle remoto da própria Anthropic exige que sua sessão fale diretamente com `api.anthropic.com` em um plano Pro, Max, Team ou Enterprise. Sua documentação lista o que o desativa: autenticação por chave de API, Amazon Bedrock, Agent Platform do Google Cloud, Microsoft Foundry e qualquer `ANTHROPIC_BASE_URL` personalizada apontando para um gateway ou proxy de LLM — mesmo se você estiver conectado com claude.ai.
 
-O PandaNpc fala com a CLI da sua máquina, não com um provedor de modelos. Seja qual for o endpoint, gateway ou modelo que você configurou, a conexão funciona da mesma forma — **e seu código nunca sai da sua máquina.**
+O PandaSI fala com a CLI da sua máquina, não com um provedor de modelos. Seja qual for o endpoint, gateway ou modelo que você configurou, a conexão funciona da mesma forma — **e seu código nunca sai da sua máquina.**
 
 ## Seus dispositivos em uma rede privada
 
@@ -90,12 +90,12 @@ Cada máquina em que você faz login — desktops, servidores e seu **celular** 
 | **E-mail que seu agente pode ler** | Conecte uma caixa de correio via IMAP, incluindo histórico, para que seu agente possa pesquisar e responder perguntas sobre ela. |
 | **Rankings de modelos** | Dezesseis rankings — chat, codificação, imagem, vídeo, TTS, ASR, agentes e mais — do arena.ai, OpenRouter e Artificial Analysis. |
 | **Captura de tela e OCR** | Capture, anote, fixe na tela, extraia texto e traduza-o, com marca d'água. |
-| **Servidor MCP** | Controle o PandaNpc a partir de qualquer cliente compatível com MCP. |
+| **Servidor MCP** | Controle o PandaSI a partir de qualquer cliente compatível com MCP. |
 
 ## Onde roda
 
 **Windows · macOS · Linux · iOS · qualquer navegador** — com 29 idiomas de interface e um design Liquid Glass estilo Apple em claro e escuro.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
