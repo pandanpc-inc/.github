@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Agenții tăi de codare, mașinile tale, rețeaua ta privată — accesibili de oriunde.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Descărcare</a> ·
-  <a href="https://pandanpc.com/docs">Documentație</a> ·
-  <a href="https://pandanpc.com/leaderboard">Clasamente</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Descărcare</a> ·
+  <a href="https://pandasi.ai/docs">Documentație</a> ·
+  <a href="https://pandasi.ai/leaderboard">Clasamente</a>
 </p>
 
 ---
 
-Agentul tău de codare continuă să ruleze pe propria ta mașină — fișierele tale, checkout-ul tău git, mediul tău. PandaNpc rulează o punte mică lângă el și îți oferă o conexiune live de oriunde, astfel încât să poți trimite un prompt, să aprobi un apel de instrument sau să citești diff-ul fără să fii la acel birou.
+Agentul tău de codare continuă să ruleze pe propria ta mașină — fișierele tale, checkout-ul tău git, mediul tău. PandaSI rulează o punte mică lângă el și îți oferă o conexiune live de oriunde, astfel încât să poți trimite un prompt, să aprobi un apel de instrument sau să citești diff-ul fără să fii la acel birou.
 
 În jurul acesteia se află restul aplicației: o rețea privată de dispozitive, chat multi-model, note, un terminal, rulări programate ale agenților, e-mail pe care agentul tău îl poate citi și clasamente live ale modelelor.
 
@@ -67,7 +67,7 @@ Agentul tău de codare continuă să ruleze pe propria ta mașină — fișierel
 
 Propriul control de la distanță al Anthropic cere ca sesiunea ta să vorbească direct cu `api.anthropic.com` pe un plan Pro, Max, Team sau Enterprise. Documentația sa listează ce îl dezactivează: autentificare prin cheie API, Amazon Bedrock, Agent Platform de la Google Cloud, Microsoft Foundry și orice `ANTHROPIC_BASE_URL` personalizat care indică spre un gateway sau proxy LLM — chiar dacă ești autentificat cu claude.ai.
 
-PandaNpc vorbește cu CLI-ul de pe mașina ta, nu cu un furnizor de modele. Indiferent ce endpoint, gateway sau model ai configurat, conexiunea funcționează la fel — **iar codul tău nu părăsește niciodată mașina ta.**
+PandaSI vorbește cu CLI-ul de pe mașina ta, nu cu un furnizor de modele. Indiferent ce endpoint, gateway sau model ai configurat, conexiunea funcționează la fel — **iar codul tău nu părăsește niciodată mașina ta.**
 
 ## Dispozitivele tale pe o singură rețea privată
 
@@ -90,12 +90,12 @@ Fiecare mașină pe care te autentifici — desktopuri, servere și **telefonul*
 | **E-mail pe care agentul tău îl poate citi** | Conectează o căsuță poștală prin IMAP, inclusiv istoricul, astfel încât agentul tău să o poată căuta și să răspundă la întrebări despre ea. |
 | **Clasamente de modele** | Șaisprezece clasamente — chat, codare, imagini, video, TTS, ASR, agenți și multe altele — de la arena.ai, OpenRouter și Artificial Analysis. |
 | **Captură de ecran și OCR** | Capturează, adnotează, fixează pe ecran, extrage textul și traduce-l, cu filigran. |
-| **Server MCP** | Controlează PandaNpc din orice client compatibil MCP. |
+| **Server MCP** | Controlează PandaSI din orice client compatibil MCP. |
 
 ## Unde rulează
 
 **Windows · macOS · Linux · iOS · orice browser** — cu 29 de limbi pentru interfață și un design Liquid Glass în stil Apple, în modul luminos și în cel întunecat.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
