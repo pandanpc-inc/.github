@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>あなたのコーディングエージェント、あなたのマシン、あなたのプライベートネットワーク — どこからでもアクセス可能。</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">ダウンロード</a> ·
-  <a href="https://pandanpc.com/docs">ドキュメント</a> ·
-  <a href="https://pandanpc.com/leaderboard">リーダーボード</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">ダウンロード</a> ·
+  <a href="https://pandasi.ai/docs">ドキュメント</a> ·
+  <a href="https://pandasi.ai/leaderboard">リーダーボード</a>
 </p>
 
 ---
 
-あなたのコーディングエージェントは、あなた自身のマシン上で稼働し続けます — あなたのファイル、あなたのgitチェックアウト、あなたの環境。PandaNpcはその隣で小さなブリッジを実行し、どこからでもライブ接続を提供するため、そのデスクにいなくてもプロンプトを送信したり、ツール呼び出しを承認したり、diffを読んだりできます。
+あなたのコーディングエージェントは、あなた自身のマシン上で稼働し続けます — あなたのファイル、あなたのgitチェックアウト、あなたの環境。PandaSIはその隣で小さなブリッジを実行し、どこからでもライブ接続を提供するため、そのデスクにいなくてもプロンプトを送信したり、ツール呼び出しを承認したり、diffを読んだりできます。
 
 その周りには、アプリの他の機能があります: プライベートデバイスネットワーク、マルチモデルチャット、ノート、ターミナル、スケジュールされたエージェント実行、エージェントが読めるメール、ライブモデルリーダーボード。
 
@@ -67,7 +67,7 @@
 
 Anthropic純正のリモートコントロールは、Pro、Max、Team、Enterpriseプランでセッションが直接 `api.anthropic.com` と通信する必要があります。そのドキュメントには、機能を無効にする条件が列挙されています: APIキー認証、Amazon Bedrock、Google Cloud の Agent Platform、Microsoft Foundry、そしてLLMゲートウェイやプロキシを指すカスタムの `ANTHROPIC_BASE_URL` — claude.ai にサインインしている場合でも同様です。
 
-PandaNpcはモデルプロバイダーではなく、あなたのマシン上のCLIと通信します。設定しているエンドポイント、ゲートウェイ、モデルがどれであっても、接続は同じように機能します — **そして、あなたのコードがマシンの外に出ることはありません。**
+PandaSIはモデルプロバイダーではなく、あなたのマシン上のCLIと通信します。設定しているエンドポイント、ゲートウェイ、モデルがどれであっても、接続は同じように機能します — **そして、あなたのコードがマシンの外に出ることはありません。**
 
 ## 1つのプライベートネットワーク上のあなたのデバイス
 
@@ -90,12 +90,12 @@ PandaNpcはモデルプロバイダーではなく、あなたのマシン上の
 | **エージェントが読めるメール** | 履歴を含めてIMAP経由でメールボックスに接続し、エージェントが検索して質問に答えられるようにします。 |
 | **モデルリーダーボード** | arena.ai、OpenRouter、Artificial Analysis による16のボード — チャット、コーディング、画像、動画、TTS、ASR、エージェントなど。 |
 | **スクリーンショット & OCR** | キャプチャ、注釈、画面へのピン留め、テキスト抽出と翻訳、ウォーターマーク機能。 |
-| **MCPサーバー** | MCP対応クライアントからPandaNpcを操作できます。 |
+| **MCPサーバー** | MCP対応クライアントからPandaSIを操作できます。 |
 
 ## 対応環境
 
 **Windows · macOS · Linux · iOS · 任意のブラウザ** — 29のインターフェース言語と、AppleスタイルのLiquid Glassデザイン(ライト/ダーク)に対応。
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
