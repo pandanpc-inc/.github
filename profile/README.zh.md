@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>你的编码代理、你的机器、你的私有网络 — 可从任何地方访问。</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">下载</a> ·
-  <a href="https://pandanpc.com/docs">文档</a> ·
-  <a href="https://pandanpc.com/leaderboard">排行榜</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">下载</a> ·
+  <a href="https://pandasi.ai/docs">文档</a> ·
+  <a href="https://pandasi.ai/leaderboard">排行榜</a>
 </p>
 
 ---
 
-你的编码代理继续在你自己的机器上运行 — 你的文件、你的 git 检出、你的环境。PandaNpc 在它旁边运行一个小型桥接程序，让你可以从任何地方获得实时连接，这样你就可以发送提示、批准工具调用或读取 diff，而无需坐在那台桌前。
+你的编码代理继续在你自己的机器上运行 — 你的文件、你的 git 检出、你的环境。PandaSI 在它旁边运行一个小型桥接程序，让你可以从任何地方获得实时连接，这样你就可以发送提示、批准工具调用或读取 diff，而无需坐在那台桌前。
 
 应用的其他部分围绕于此：私有设备网络、多模型聊天、笔记、终端、定时代理任务、你的代理可以阅读的邮件，以及实时模型排行榜。
 
@@ -67,7 +67,7 @@
 
 Anthropic 自家的远程控制要求你的会话在 Pro、Max、Team 或 Enterprise 套餐上直接与 `api.anthropic.com` 通信。其文档列出了会使其失效的情况：API 密钥认证、Amazon Bedrock、Google Cloud 的 Agent Platform、Microsoft Foundry，以及任何指向 LLM 网关或代理的自定义 `ANTHROPIC_BASE_URL` — 即使你已使用 claude.ai 登录。
 
-PandaNpc 与你机器上的 CLI 通信，而不是与模型提供商通信。无论你配置了哪个端点、网关或模型，连接都以同样的方式工作 — **而且你的代码永远不会离开你的机器。**
+PandaSI 与你机器上的 CLI 通信，而不是与模型提供商通信。无论你配置了哪个端点、网关或模型，连接都以同样的方式工作 — **而且你的代码永远不会离开你的机器。**
 
 ## 你的设备在一个私有网络上
 
@@ -90,12 +90,12 @@ PandaNpc 与你机器上的 CLI 通信，而不是与模型提供商通信。无
 | **代理可阅读的邮件** | 通过 IMAP 连接邮箱，包括历史记录，让你的代理可以搜索并回答相关问题。 |
 | **模型排行榜** | 十六个榜单 — 聊天、编码、图像、视频、TTS、ASR、代理等 — 数据来自 arena.ai、OpenRouter 和 Artificial Analysis。 |
 | **截图与 OCR** | 捕获、标注、固定到屏幕、提取文本并翻译，支持水印。 |
-| **MCP 服务器** | 从任何支持 MCP 的客户端驱动 PandaNpc。 |
+| **MCP 服务器** | 从任何支持 MCP 的客户端驱动 PandaSI。 |
 
 ## 运行平台
 
 **Windows · macOS · Linux · iOS · 任何浏览器** — 支持 29 种界面语言，并提供深色和浅色模式的 Apple 风格 Liquid Glass 设计。
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
