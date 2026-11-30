@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Tác nhân lập trình của bạn, máy của bạn, mạng riêng của bạn — có thể truy cập từ bất cứ đâu.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Tải xuống</a> ·
-  <a href="https://pandanpc.com/docs">Tài liệu</a> ·
-  <a href="https://pandanpc.com/leaderboard">Bảng xếp hạng</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Tải xuống</a> ·
+  <a href="https://pandasi.ai/docs">Tài liệu</a> ·
+  <a href="https://pandasi.ai/leaderboard">Bảng xếp hạng</a>
 </p>
 
 ---
 
-Tác nhân lập trình của bạn tiếp tục chạy trên chính máy của bạn — tệp của bạn, bản git checkout của bạn, môi trường của bạn. PandaNpc chạy một cầu nối nhỏ bên cạnh nó và cung cấp cho bạn một kết nối thời gian thực từ bất cứ đâu, để bạn có thể gửi lời nhắc, phê duyệt lời gọi công cụ hoặc đọc phần diff mà không cần ngồi tại bàn làm việc đó.
+Tác nhân lập trình của bạn tiếp tục chạy trên chính máy của bạn — tệp của bạn, bản git checkout của bạn, môi trường của bạn. PandaSI chạy một cầu nối nhỏ bên cạnh nó và cung cấp cho bạn một kết nối thời gian thực từ bất cứ đâu, để bạn có thể gửi lời nhắc, phê duyệt lời gọi công cụ hoặc đọc phần diff mà không cần ngồi tại bàn làm việc đó.
 
 Xung quanh đó là phần còn lại của ứng dụng: mạng thiết bị riêng, trò chuyện đa mô hình, ghi chú, trình cuối, các phiên chạy tác nhân theo lịch, thư mà tác nhân của bạn có thể đọc, và bảng xếp hạng mô hình trực tiếp.
 
@@ -67,7 +67,7 @@ Xung quanh đó là phần còn lại của ứng dụng: mạng thiết bị ri
 
 Tính năng Điều khiển từ xa của Anthropic yêu cầu phiên của bạn phải kết nối trực tiếp tới `api.anthropic.com` trên gói Pro, Max, Team hoặc Enterprise. Tài liệu của nó liệt kê những gì khiến nó bị tắt: xác thực bằng API key, Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, và bất kỳ `ANTHROPIC_BASE_URL` tùy chỉnh nào trỏ tới một cổng hoặc proxy LLM — ngay cả khi bạn đã đăng nhập bằng claude.ai.
 
-PandaNpc trò chuyện với CLI trên máy của bạn, không phải với nhà cung cấp mô hình. Dù bạn cấu hình endpoint, cổng hoặc mô hình nào, kết nối vẫn hoạt động giống nhau — **và mã của bạn không bao giờ rời khỏi máy của bạn.**
+PandaSI trò chuyện với CLI trên máy của bạn, không phải với nhà cung cấp mô hình. Dù bạn cấu hình endpoint, cổng hoặc mô hình nào, kết nối vẫn hoạt động giống nhau — **và mã của bạn không bao giờ rời khỏi máy của bạn.**
 
 ## Các thiết bị của bạn trên một mạng riêng
 
@@ -90,12 +90,12 @@ Mọi máy bạn đăng nhập — máy tính để bàn, máy chủ và **đi�
 | **Thư mà tác nhân của bạn có thể đọc** | Kết nối hộp thư qua IMAP, bao gồm lịch sử, để tác nhân của bạn có thể tìm kiếm và trả lời các câu hỏi về nó. |
 | **Bảng xếp hạng mô hình** | Mười sáu bảng — trò chuyện, lập trình, hình ảnh, video, TTS, ASR, tác nhân và hơn thế nữa — từ arena.ai, OpenRouter và Artificial Analysis. |
 | **Ảnh chụp màn hình & OCR** | Chụp, chú thích, ghim lên màn hình, trích xuất văn bản và dịch nó, với hình mờ. |
-| **Máy chủ MCP** | Điều khiển PandaNpc từ bất kỳ ứng dụng khách nào hỗ trợ MCP. |
+| **Máy chủ MCP** | Điều khiển PandaSI từ bất kỳ ứng dụng khách nào hỗ trợ MCP. |
 
 ## Nơi nó chạy
 
 **Windows · macOS · Linux · iOS · mọi trình duyệt** — với 29 ngôn ngữ giao diện và thiết kế Liquid Glass phong cách Apple ở chế độ sáng và tối.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
