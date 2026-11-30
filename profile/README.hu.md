@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>A kódoló ügynökeid, a gépeid, a privát hálózatod — bárhonnan elérhető.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Letöltés</a> ·
-  <a href="https://pandanpc.com/docs">Dokumentáció</a> ·
-  <a href="https://pandanpc.com/leaderboard">Ranglisták</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Letöltés</a> ·
+  <a href="https://pandasi.ai/docs">Dokumentáció</a> ·
+  <a href="https://pandasi.ai/leaderboard">Ranglisták</a>
 </p>
 
 ---
 
-A kódoló ügynököd továbbra is a saját gépeden fut — a fájljaid, a git checkoutod, a környezeted. A PandaNpc egy kis hidat futtat mellette, és élő kapcsolatot ad bárhonnan, így küldhetsz promptot, jóváhagyhatsz egy eszközhívást, vagy elolvashatod a diffet anélkül, hogy az íróasztalnál ülnél.
+A kódoló ügynököd továbbra is a saját gépeden fut — a fájljaid, a git checkoutod, a környezeted. A PandaSI egy kis hidat futtat mellette, és élő kapcsolatot ad bárhonnan, így küldhetsz promptot, jóváhagyhatsz egy eszközhívást, vagy elolvashatod a diffet anélkül, hogy az íróasztalnál ülnél.
 
 E köré épül az alkalmazás többi része: privát eszközhálózat, többmodelles chat, jegyzetek, terminál, ütemezett ügynökfuttatások, e-mail, amelyet az ügynököd el tud olvasni, és élő modell-ranglisták.
 
@@ -67,7 +67,7 @@ E köré épül az alkalmazás többi része: privát eszközhálózat, többmod
 
 Az Anthropic saját távirányítása megköveteli, hogy a munkameneted közvetlenül az `api.anthropic.com` címmel beszéljen Pro, Max, Team vagy Enterprise csomagon. A dokumentációja felsorolja, mi kapcsolja ki: API-kulcsos hitelesítés, Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry, és bármilyen egyedi `ANTHROPIC_BASE_URL`, amely egy LLM-átjáróra vagy proxyra mutat — még akkor is, ha claude.ai-val vagy bejelentkezve.
 
-A PandaNpc a gépeden futó CLI-vel beszél, nem egy modellszolgáltatóval. Bármilyen végpontot, átjárót vagy modellt is konfiguráltál, a kapcsolat ugyanúgy működik — **és a kódod soha nem hagyja el a gépedet.**
+A PandaSI a gépeden futó CLI-vel beszél, nem egy modellszolgáltatóval. Bármilyen végpontot, átjárót vagy modellt is konfiguráltál, a kapcsolat ugyanúgy működik — **és a kódod soha nem hagyja el a gépedet.**
 
 ## Az eszközeid egy privát hálózaton
 
@@ -90,12 +90,12 @@ Minden gép, amelyre bejelentkezel — asztali számítógépek, szerverek és a
 | **E-mail, amelyet az ügynököd el tud olvasni** | Csatlakoztass egy postafiókot IMAP-en keresztül, beleértve az előzményeket is, így az ügynököd kereshet benne, és válaszolhat a vele kapcsolatos kérdésekre. |
 | **Modell-ranglisták** | Tizenhat ranglista — chat, kódolás, kép, videó, TTS, ASR, ügynökök és még több — az arena.ai, OpenRouter és Artificial Analysis oldaláról. |
 | **Képernyőkép és OCR** | Készíts, annotálj, rögzíts a képernyőre, nyerj ki szöveget és fordítsd le, vízjelezéssel. |
-| **MCP szerver** | Vezéreld a PandaNpc-t bármely MCP-képes kliensből. |
+| **MCP szerver** | Vezéreld a PandaSI-t bármely MCP-képes kliensből. |
 
 ## Hol fut
 
 **Windows · macOS · Linux · iOS · bármely böngésző** — 29 felületi nyelvvel és Apple-stílusú Liquid Glass dizájnnal, világos és sötét módban.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
