@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>סוכני הקידוד שלך, המכונות שלך, הרשת הפרטית שלך — נגישים מכל מקום.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">הורדה</a> ·
-  <a href="https://pandanpc.com/docs">תיעוד</a> ·
-  <a href="https://pandanpc.com/leaderboard">לוחות תוצאות</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">הורדה</a> ·
+  <a href="https://pandasi.ai/docs">תיעוד</a> ·
+  <a href="https://pandasi.ai/leaderboard">לוחות תוצאות</a>
 </p>
 
 ---
 
-סוכן הקידוד שלך ממשיך לרוץ על המכונה שלך — הקבצים שלך, ה-git checkout שלך, הסביבה שלך. PandaNpc מריץ גשר קטן לצדו ונותן לך חיבור חי מכל מקום, כך שתוכל לשלוח הנחיה, לאשר קריאת כלי, או לקרוא את ה-diff מבלי להיות ליד השולחן.
+סוכן הקידוד שלך ממשיך לרוץ על המכונה שלך — הקבצים שלך, ה-git checkout שלך, הסביבה שלך. PandaSI מריץ גשר קטן לצדו ונותן לך חיבור חי מכל מקום, כך שתוכל לשלוח הנחיה, לאשר קריאת כלי, או לקרוא את ה-diff מבלי להיות ליד השולחן.
 
 מסביב לזה יושבת שאר האפליקציה: רשת מכשירים פרטית, צ'אט מולטי-מודלי, הערות, טרמינל, ריצות סוכן מתוזמנות, דואר שהסוכן שלך יכול לקרוא, ולוחות תוצאות חיים של מודלים.
 
@@ -67,7 +67,7 @@
 
 השליטה מרחוק של Anthropic עצמה דורשת שהסשן שלך ידבר ישירות עם `api.anthropic.com` בתוכנית Pro, Max, Team או Enterprise. התיעוד שלה מפרט מה מכבה אותה: אימות מפתח API, Amazon Bedrock, Agent Platform של Google Cloud, Microsoft Foundry, וכל `ANTHROPIC_BASE_URL` מותאם שמצביע על gateway או proxy של LLM — אפילו אם אתה מחובר עם claude.ai.
 
-PandaNpc מדבר עם ה-CLI על המכונה שלך, לא עם ספק מודל. כל נקודת קצה, gateway או מודל שהגדרת, החיבור עובד באותה צורה — **והקוד שלך לעולם לא עוזב את המכונה שלך.**
+PandaSI מדבר עם ה-CLI על המכונה שלך, לא עם ספק מודל. כל נקודת קצה, gateway או מודל שהגדרת, החיבור עובד באותה צורה — **והקוד שלך לעולם לא עוזב את המכונה שלך.**
 
 ## המכשירים שלך ברשת פרטית אחת
 
@@ -90,12 +90,12 @@ PandaNpc מדבר עם ה-CLI על המכונה שלך, לא עם ספק מוד�
 | **דואר שהסוכן שלך יכול לקרוא** | חבר תיבת דואר דרך IMAP, כולל היסטוריה, כדי שהסוכן שלך יוכל לחפש בה ולענות על שאלות עליה. |
 | **לוחות תוצאות של מודלים** | שישה עשר לוחות — צ'אט, קוד, תמונה, וידאו, TTS, ASR, סוכנים ועוד — מ-arena.ai, OpenRouter ו-Artificial Analysis. |
 | **צילום מסך ו-OCR** | צלם, סמן, הצמד למסך, חלץ טקסט ותרגם אותו, עם סימון מים. |
-| **שרת MCP** | הפעל את PandaNpc מכל לקוח תומך MCP. |
+| **שרת MCP** | הפעל את PandaSI מכל לקוח תומך MCP. |
 
 ## איפה זה רץ
 
 **Windows · macOS · Linux · iOS · כל דפדפן** — עם 29 שפות ממשק ועיצוב Liquid Glass בסגנון Apple בגוונים בהיר וכהה.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
