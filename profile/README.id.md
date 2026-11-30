@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Agen coding Anda, mesin Anda, jaringan pribadi Anda — dapat diakses dari mana saja.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Unduh</a> ·
-  <a href="https://pandanpc.com/docs">Dokumentasi</a> ·
-  <a href="https://pandanpc.com/leaderboard">Papan Peringkat</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Unduh</a> ·
+  <a href="https://pandasi.ai/docs">Dokumentasi</a> ·
+  <a href="https://pandasi.ai/leaderboard">Papan Peringkat</a>
 </p>
 
 ---
 
-Agen coding Anda terus berjalan di mesin Anda sendiri — file Anda, git checkout Anda, lingkungan Anda. PandaNpc menjalankan bridge kecil di sampingnya dan memberi Anda koneksi langsung dari mana saja, sehingga Anda dapat mengirim prompt, menyetujui panggilan alat, atau membaca diff tanpa harus berada di meja tersebut.
+Agen coding Anda terus berjalan di mesin Anda sendiri — file Anda, git checkout Anda, lingkungan Anda. PandaSI menjalankan bridge kecil di sampingnya dan memberi Anda koneksi langsung dari mana saja, sehingga Anda dapat mengirim prompt, menyetujui panggilan alat, atau membaca diff tanpa harus berada di meja tersebut.
 
 Di sekitarnya terdapat fitur aplikasi lainnya: jaringan perangkat pribadi, chat multi-model, catatan, terminal, penjadwalan agen, email yang dapat dibaca agen Anda, dan papan peringkat model langsung.
 
@@ -67,7 +67,7 @@ Di sekitarnya terdapat fitur aplikasi lainnya: jaringan perangkat pribadi, chat 
 
 Kontrol Jarak Jauh milik Anthropic mengharuskan sesi Anda berbicara langsung ke `api.anthropic.com` pada paket Pro, Max, Tim, atau Enterprise. Dokumentasinya mencantumkan hal-hal yang menonaktifkannya: autentikasi kunci API, Amazon Bedrock, Agent Platform Google Cloud, Microsoft Foundry, dan `ANTHROPIC_BASE_URL` kustom apa pun yang mengarah ke gateway atau proxy LLM — bahkan jika Anda masuk dengan claude.ai.
 
-PandaNpc berbicara ke CLI di mesin Anda, bukan ke penyedia model. Apa pun endpoint, gateway, atau model yang Anda konfigurasikan, koneksinya tetap berfungsi sama — **dan kode Anda tidak pernah meninggalkan mesin Anda.**
+PandaSI berbicara ke CLI di mesin Anda, bukan ke penyedia model. Apa pun endpoint, gateway, atau model yang Anda konfigurasikan, koneksinya tetap berfungsi sama — **dan kode Anda tidak pernah meninggalkan mesin Anda.**
 
 ## Perangkat Anda dalam satu jaringan pribadi
 
@@ -90,12 +90,12 @@ Setiap mesin tempat Anda masuk — desktop, server, dan **ponsel** Anda — berg
 | **Email yang dapat dibaca agen Anda** | Hubungkan kotak surat melalui IMAP, termasuk riwayat, sehingga agen Anda dapat mencarinya dan menjawab pertanyaan tentangnya. |
 | **Papan peringkat model** | Enam belas papan — chat, coding, gambar, video, TTS, ASR, agen, dan lainnya — dari arena.ai, OpenRouter, dan Artificial Analysis. |
 | **Tangkapan layar & OCR** | Tangkap, beri anotasi, sematkan ke layar, ekstrak teks dan terjemahkan, dengan tanda air. |
-| **Server MCP** | Kendalikan PandaNpc dari klien apa pun yang mendukung MCP. |
+| **Server MCP** | Kendalikan PandaSI dari klien apa pun yang mendukung MCP. |
 
 ## Di mana ia berjalan
 
 **Windows · macOS · Linux · iOS · browser apa pun** — dengan 29 bahasa antarmuka dan desain Liquid Glass ala Apple dalam mode terang dan gelap.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
