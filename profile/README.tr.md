@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Kodlama ajanlarınız, makineleriniz, özel ağınız — her yerden erişilebilir.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">İndir</a> ·
-  <a href="https://pandanpc.com/docs">Belgeler</a> ·
-  <a href="https://pandanpc.com/leaderboard">Sıralamalar</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">İndir</a> ·
+  <a href="https://pandasi.ai/docs">Belgeler</a> ·
+  <a href="https://pandasi.ai/leaderboard">Sıralamalar</a>
 </p>
 
 ---
 
-Kodlama ajanınız kendi makinenizde çalışmaya devam eder — dosyalarınız, git checkout'unuz, ortamınız. PandaNpc, ajanınızın yanında küçük bir köprü çalıştırır ve size her yerden canlı bir bağlantı sağlar; böylece o masada olmadan bir istem gönderebilir, bir araç çağrısını onaylayabilir veya diff'i okuyabilirsiniz.
+Kodlama ajanınız kendi makinenizde çalışmaya devam eder — dosyalarınız, git checkout'unuz, ortamınız. PandaSI, ajanınızın yanında küçük bir köprü çalıştırır ve size her yerden canlı bir bağlantı sağlar; böylece o masada olmadan bir istem gönderebilir, bir araç çağrısını onaylayabilir veya diff'i okuyabilirsiniz.
 
 Bunun etrafında uygulamanın geri kalanı yer alır: özel bir cihaz ağı, çok modelli sohbet, notlar, bir terminal, zamanlanmış ajan çalıştırmaları, ajanınızın okuyabildiği e-posta ve canlı model sıralamaları.
 
@@ -67,7 +67,7 @@ Bunun etrafında uygulamanın geri kalanı yer alır: özel bir cihaz ağı, ço
 
 Anthropic'in kendi uzaktan kontrolü, oturumunuzun Pro, Max, Team veya Enterprise planında doğrudan `api.anthropic.com` ile konuşmasını gerektirir. Belgeleri, onu kapatan şeyleri listeler: API anahtarı kimlik doğrulaması, Amazon Bedrock, Google Cloud'un Agent Platform'u, Microsoft Foundry ve bir LLM ağ geçidine veya proxy'sine işaret eden herhangi bir özel `ANTHROPIC_BASE_URL` — claude.ai ile oturum açmış olsanız bile.
 
-PandaNpc, makinenizdeki CLI ile konuşur, bir model sağlayıcısıyla değil. Hangi uç noktayı, ağ geçidini veya modeli yapılandırdıysanız, bağlantı aynı şekilde çalışır — **ve kodunuz makinenizden asla ayrılmaz.**
+PandaSI, makinenizdeki CLI ile konuşur, bir model sağlayıcısıyla değil. Hangi uç noktayı, ağ geçidini veya modeli yapılandırdıysanız, bağlantı aynı şekilde çalışır — **ve kodunuz makinenizden asla ayrılmaz.**
 
 ## Cihazlarınız tek bir özel ağda
 
@@ -90,12 +90,12 @@ Oturum açtığınız her makine — masaüstleri, sunucular ve **telefonunuz** 
 | **Ajanınızın okuyabildiği e-posta** | Geçmiş dahil bir posta kutusunu IMAP üzerinden bağlayın; böylece ajanınız onu arayabilir ve hakkındaki soruları yanıtlayabilir. |
 | **Model sıralamaları** | On altı tablo — sohbet, kodlama, görüntü, video, TTS, ASR, ajanlar ve daha fazlası — arena.ai, OpenRouter ve Artificial Analysis'tan. |
 | **Ekran görüntüsü ve OCR** | Yakalayın, açıklama ekleyin, ekrana sabitleyin, metni çıkarın ve çevirin; filigranlama ile. |
-| **MCP sunucusu** | PandaNpc'yi MCP uyumlu herhangi bir istemciden yönetin. |
+| **MCP sunucusu** | PandaSI'yi MCP uyumlu herhangi bir istemciden yönetin. |
 
 ## Nerede çalışır
 
 **Windows · macOS · Linux · iOS · herhangi bir tarayıcı** — 29 arayüz dili ve açık ve koyu temalı Apple tarzı Liquid Glass tasarımıyla.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
