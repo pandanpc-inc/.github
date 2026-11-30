@@ -31,10 +31,10 @@
 </p>
 
 <p align="center">
-  <img src="https://pandanpc.com/logo.png" width="112" alt="PandaNpc" />
+  <img src="https://pandasi.ai/logo.png" width="112" alt="PandaSI" />
 </p>
 
-<h1 align="center">PandaNpc</h1>
+<h1 align="center">PandaSI</h1>
 
 <p align="center">
   <b>Jouw codeagent, jouw machines, jouw privénetwerk — overal bereikbaar.</b><br />
@@ -42,15 +42,15 @@
 </p>
 
 <p align="center">
-  <a href="https://pandanpc.com"><b>pandanpc.com</b></a> ·
-  <a href="https://pandanpc.com/download">Downloaden</a> ·
-  <a href="https://pandanpc.com/docs">Documentatie</a> ·
-  <a href="https://pandanpc.com/leaderboard">Ranglijsten</a>
+  <a href="https://pandasi.ai"><b>pandasi.ai</b></a> ·
+  <a href="https://pandasi.ai/download">Downloaden</a> ·
+  <a href="https://pandasi.ai/docs">Documentatie</a> ·
+  <a href="https://pandasi.ai/leaderboard">Ranglijsten</a>
 </p>
 
 ---
 
-Je codeagent blijft draaien op je eigen machine — je bestanden, je git-checkout, je omgeving. PandaNpc draait er een kleine brug naast en geeft je een live verbinding vanaf elke locatie, zodat je een prompt kunt sturen, een tool-aanroep kunt goedkeuren of de diff kunt lezen zonder achter dat bureau te zitten.
+Je codeagent blijft draaien op je eigen machine — je bestanden, je git-checkout, je omgeving. PandaSI draait er een kleine brug naast en geeft je een live verbinding vanaf elke locatie, zodat je een prompt kunt sturen, een tool-aanroep kunt goedkeuren of de diff kunt lezen zonder achter dat bureau te zitten.
 
 Daaromheen zit de rest van de app: een privéapparaatnetwerk, multi-modelchat, notities, een terminal, geplande agentruns, e-mail die je agent kan lezen, en live modelranglijsten.
 
@@ -67,7 +67,7 @@ Daaromheen zit de rest van de app: een privéapparaatnetwerk, multi-modelchat, n
 
 Anthropic's eigen bediening op afstand vereist dat je sessie rechtstreeks met `api.anthropic.com` praat op een Pro-, Max-, Team- of Enterprise-abonnement. De documentatie vermeldt wat dit uitschakelt: API-sleutelauthenticatie, Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry en elke aangepaste `ANTHROPIC_BASE_URL` die naar een LLM-gateway of proxy wijst — zelfs als je bent ingelogd met claude.ai.
 
-PandaNpc praat met de CLI op je machine, niet met een modelprovider. Welk endpoint, gateway of model je ook hebt geconfigureerd, de verbinding werkt hetzelfde — **en je code verlaat je machine nooit.**
+PandaSI praat met de CLI op je machine, niet met een modelprovider. Welk endpoint, gateway of model je ook hebt geconfigureerd, de verbinding werkt hetzelfde — **en je code verlaat je machine nooit.**
 
 ## Je apparaten op één privénetwerk
 
@@ -90,12 +90,12 @@ Elke machine waarop je inlogt — desktops, servers en je **telefoon** — maakt
 | **E-mail die je agent kan lezen** | Verbind een mailbox via IMAP, inclusief geschiedenis, zodat je agent erin kan zoeken en vragen erover kan beantwoorden. |
 | **Modelranglijsten** | Zestien lijsten — chat, coderen, afbeelding, video, TTS, ASR, agents en meer — van arena.ai, OpenRouter en Artificial Analysis. |
 | **Screenshot & OCR** | Vastleggen, annoteren, op het scherm vastpinnen, tekst extraheren en vertalen, met watermerken. |
-| **MCP-server** | Bestuur PandaNpc vanuit elke MCP-compatibele client. |
+| **MCP-server** | Bestuur PandaSI vanuit elke MCP-compatibele client. |
 
 ## Waar het draait
 
 **Windows · macOS · Linux · iOS · elke browser** — met 29 interface-talen en een Liquid Glass-design in Apple-stijl, in licht en donker.
 
 <p align="center">
-  <sub><a href="https://pandanpc.com">pandanpc.com</a></sub>
+  <sub><a href="https://pandasi.ai">pandasi.ai</a></sub>
 </p>
